@@ -1,4 +1,4 @@
-  * [What's New ?](WhatsNew.md)
+  * [What's New ?](WhatsNew)
   * [Installation](Installation.md)
   * [Downloads](Downloads.md)
   * Documentation
