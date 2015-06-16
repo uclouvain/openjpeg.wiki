@@ -1,7 +1,3 @@
-## Latest revision
-
-<wiki:gadget url="http://www.openjpeg.org/gadgetFeedXML/gadget.xml" up\_feeds="https://code.google.com/feeds/p/openjpeg/svnchanges/basic" up\_maxFeeds="1" width="500" height="150" border="1"/>
-
 ## April 2014: OpenJPEG 2.1.0 released
 
 [OpenJPEG 2.1.0](Downloads.md) has been released. More info [here](http://openjpeg.googlecode.com/svn/tags/version.2.1/NEWS) and a detailed view [here](http://openjpeg.googlecode.com/svn/tags/version.2.1/CHANGES).
