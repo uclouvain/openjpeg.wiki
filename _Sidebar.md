@@ -1,6 +1,5 @@
   * [What's New ?](WhatsNew)
   * [Installation](Installation)
-  * [Downloads](Downloads)
   * Documentation
     * [OpenJPEG library (Doxygen)](http://www.openjpeg.org/libdoc/index.html)
     * [JPEG 2000 codec](DocJ2KCodec)
