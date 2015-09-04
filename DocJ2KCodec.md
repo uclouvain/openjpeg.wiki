@@ -127,7 +127,7 @@ Irreversible compression (ICT + DWT 9-7). This option offers the possibility to 
 ```
   -s <subX,subY>
 ```
-> Subsampling factor. The value are respectively for X and Y axis. Value higher than 2 can be a source of error ! Default: no subsampling.
+> Subsampling factor in X and Y direction, for all components. Currently, this option only enlarges the image canevas and does not not actually reduce the image size. Value higher than 2 can be a source of error ! Default: no subsampling.
 
 ```
   -SOP
