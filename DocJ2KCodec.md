@@ -192,16 +192,14 @@ Foreach packet
 > Offset of the tile origin. We must keep in mind that the tile anchor point can not be on the image area. The 2 values are respectively for X and Y axis offset. Default: no offset.
 
 ```
-  -F <img width>,<img height>,<# components>,<bit-depth>,<s|u>
+  -F <width>,<height>,<ncomp>,<bitdepth>,{s,u}@<dx1>x<dy1>:...:<dxn>x<dyn>
 ```
-> Raw format specification. This option must be used when encoding an image stored under the RAW format. It defines the input image width, height, the number of components, the component bit depth and defines if the values are signed.
+> Raw input image characteristics. If subsampling is omitted, 1x1 is assumed for all components. Required only if RAW or RAWL input file is provided.
 
-> Example of a 512x512 image with 3 unsigned components of 8 bits:
+> Example of a raw 512x512 image with 4:2:0 subsampling
 ```
-opj_compress -i lena.raw -o lena.j2k -F 512,512,3,8,u
+   -F 512,512,3,8,u@1x1:2x2:2x2
 ```
-
-> As explained above, in the case of raw images with a component depth comprised between 9 and 16 bits, each component data must be stored on two bytes, the first byte containing the MSBs and the second byte the LSBs.
 
 ```
   -mct {0,1,2}
