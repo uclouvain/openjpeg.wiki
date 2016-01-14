@@ -356,6 +356,41 @@ opj_decompress ...
 > Index file. This index is a text file that summarizes the codestream. This index is useful to create a navigation process. It is identical to the one created at the encoder side, except that there is no distortion information.
 
 ```
+  -d <x0,y0,x1,y1>
+```
+> Decoding area. Set the decoded area. By default all the image is decoded.
+
+```
+  -t <tile_number>
+```
+> Tile number. Set the tile number of the decoded tile. Follow the JPEG2000 convention from left-up to bottom-up. By default all tiles are decoded.
+
+```
+  -p <comp 0 precision>[C|S][,<comp 1 precision>[C|S][,...]]
+```
+> Force the precision (bit depth) of components.
+> There shall be at least 1 value. Theres no limit on the number of values (comma separated, last values ignored if too much values). If there are less values than components, the last value is used for remaining components.
+> If 'C' is specified (default), values are clipped.
+> If 'S' is specified, values are scaled.
+> A 0 value can be specified (meaning original bit depth).
+
+```
+  -force-rgb
+```
+> Force output image colorspace to RGB.
+
+```
+  -upsample
+```
+> Downsampled components will be upsampled to image size.
+
+```
+  -split-pnm
+```
+> Split output components to different files when writing to PNM.
+
+
+```
   -h 
 ```
 > Print a help message and exit.
