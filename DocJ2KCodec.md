@@ -363,7 +363,7 @@ opj_decompress ...
 ```
   -t <tile_number>
 ```
-> Tile number. Set the tile number of the decoded tile. Follow the JPEG2000 convention from left-up to bottom-up. By default all tiles are decoded.
+> Tile number. Set the tile number of the decoded tile. Follow the JPEG2000 convention from left-up to right-bottom. By default all tiles are decoded.
 
 ```
   -p <comp 0 precision>[C|S][,<comp 1 precision>[C|S][,...]]
