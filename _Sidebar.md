@@ -1,4 +1,3 @@
-  * [What's New ?](http://www.openjpeg.org/archive.html)
   * [Installation](https://github.com/uclouvain/openjpeg/blob/master/INSTALL.md)
   * Documentation
     * [OpenJPEG library (Doxygen)](http://www.openjpeg.org/libdoc/index.html)
