@@ -1,5 +1,5 @@
   * [What's New ?](WhatsNew)
-  * [Installation](Installation)
+  * [Installation](https://github.com/uclouvain/openjpeg/blob/master/INSTALL.md)
   * Documentation
     * [OpenJPEG library (Doxygen)](http://www.openjpeg.org/libdoc/index.html)
     * [JPEG 2000 codec](DocJ2KCodec)
