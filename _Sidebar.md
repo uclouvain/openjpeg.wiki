@@ -3,8 +3,8 @@
     * [OpenJPEG library (Doxygen)](http://www.openjpeg.org/doxygen)
     * [JPEG 2000 codec](DocJ2KCodec)
     * [Motion JPEG 2000](DocMJ2K)
+    * [OpenJPIP](JPIP)
     * [Documentation about structures in OpenJPEGv2](DocStructOPJv2)
-    * [JPIP](JPIP)
   * Tests
     * [Conformance Testing](ConformanceTesting)
     * [Test Suite Documentation](TestSuiteDocumentation)
