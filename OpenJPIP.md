@@ -56,8 +56,8 @@ The documentation can be build this way (requires doxygen utility):
 # Usage
 
 ## Preliminary notes
-  * HTML documentation is available at http://www.openjpeg.org/jpip/doc/html
-  * Example image is available at http://www.openjpeg.org/jpip/data/copenhague1.zip (Gray), http://www.openjpeg.org/jpip/data/16.jp2 (Color)
+  * HTML documentation is available at http://sites-final.uclouvain.be/openjpeg/jpip/doc/html
+  * Example image is available at http://sites-final.uclouvain.be/openjpeg/jpip/data/copenhague1.zip (Gray), http://sites-final.uclouvain.be/openjpeg/jpip/data/16.jp2 (Color)
 
 ## Webserver
 > You need a webserver running with the fastcgi module enabled and correctly configured.
@@ -68,7 +68,7 @@ The documentation can be build this way (requires doxygen utility):
 ```
 
 > where /var/www is your DocumentRoot.
-> Please refer to 'http://www.openjpeg.org/jpip/doc/ApacheFastCGITutorial.pdf' for more details.
+> Please refer to 'http://sites-final.uclouvain.be/openjpeg/jpip/doc/ApacheFastCGITutorial.pdf' for more details.
 
 ## Server
   1. Store JP2 files in the same directory as opj\_server
