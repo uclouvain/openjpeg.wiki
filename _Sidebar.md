@@ -1,6 +1,6 @@
   * [Installation](https://github.com/uclouvain/openjpeg/blob/master/INSTALL.md)
   * Documentation
-    * [OpenJPEG library (Doxygen)](http://www.openjpeg.org/libdoc/index.html)
+    * [OpenJPEG library (Doxygen)](http://www.openjpeg.org/doxygen)
     * [JPEG 2000 codec](DocJ2KCodec)
     * [Motion JPEG 2000](DocMJ2K)
     * [Documentation about structures in OpenJPEGv2](DocStructOPJv2)
