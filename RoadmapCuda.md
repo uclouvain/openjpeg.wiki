@@ -1,7 +1,7 @@
 # Introduction
 
 GSoC 2012 did produce some nice optimized CUDA code for OpenJPEG:
-https://gitorious.org/~aditya12agd5/openjpeg-optimization/aditya12agd5s-openjpeg-optimization
+https://gitorious.org/openjpeg-optimization/aditya12agd5s-openjpeg-optimization/
 
 This page will describe the steps to integrate this branch into svn/trunk
 
