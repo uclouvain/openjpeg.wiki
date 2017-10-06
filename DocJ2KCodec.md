@@ -389,6 +389,15 @@ opj_decompress ...
 ```
 > Split output components to different files when writing to PNM.
 
+```
+  -threads <num_threads | ALL_CPUS>
+```
+> Number of threads to use for decoding or ALL_CPUS for all available cores.
+
+```
+  -c first_comp_index[,second_comp_index][,...]
+```
+> To limit the number of components to decoded. Component indices are numbered starting at 0
 
 ```
   -h 
